@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Examination Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class=" box">
+        <h1>Online Examination Portal</h1>
+        <div class="menu">
+            <a href="home.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="registration.html">Registration Form</a>
+           <a href="test.html">Test</a>
+            <a href="result.html">Results Page</a>
+        </div>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSD Vision & Mission</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    
+    <main>
+        <section>
+            <h2>CSD Vision</h2>
+            <p>To become a pioneer in providing high quality education and research in the area of computer science and engineering.</p>
+
+            <h2>CSD Mission</h2>
+            <ul>
+                <li>Enrich society and advance computer science and engineering by preparing graduates with the knowledge, ability, and skill to become innovators and leaders who are able to contribute to the aspirations of the country and society.</li>
+                <li>Benefit humanity through research, creativity, problem solving, and application development.</li>
+                <li>Share knowledge and expertise to benefit the country, the region, and beyond while inspiring people to engage in computing fields.</li>
+            </ul>
+
+            <h2>CSD Program Educational Objectives (PEOs)</h2>
+            <ul>
+                <li>PEO1: Be employed as a practicing engineer in fields such as design, development, testing and research or undertake higher studies.</li>
+                <li>PEO2: Engage in lifelong self-directed learning, a capacity that is vital for success in today’s global and rapidly changing engineering environment.</li>
+                <li>PEO3: Create new methods/processes to meet the society needs with their knowledge.</li>
+                <li>PEO4: Conduct themselves as ethical and responsible professionals with good communication skills and demonstrate leadership skills.</li>
+            </ul>
+
+            <h2>CSD Program Outcomes (POs)</h2>
+            <ul>
+                <li>Engineering Knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.</li>
+                <li>Problem Analysis: Identify, formulate, review research literature, and analyze complex engineering problems...</li>
+                <li>Design/Development of Solutions: Design solutions for complex engineering problems...</li>
+                <li>Conduct Investigations of Complex Problems: Use research-based knowledge...</li>
+                <li>Modern Tool Usage: Create, select, and apply appropriate techniques...</li>
+                <li>The Engineer and Society: Apply reasoning informed by the contextual knowledge...</li>
+                <li>Environment and Sustainability: Understand the impact of professional engineering solutions...</li>
+                <li>Ethics: Apply ethical principles and commit to professional ethics...</li>
+                <li>Individual and Team Work: Function effectively as an individual and as a member or leader in teams...</li>
+                <li>Communication: Communicate effectively on complex engineering activities...</li>
+                <li>Project Management and Finance: Demonstrate knowledge and understanding of engineering and management principles...</li>
+                <li>Life-long Learning: Recognize the need for, and have the preparation and ability to engage in lifelong learning...</li>
+            </ul>
+
+            <h2>CSD Program Specific Outcomes (PSOs)</h2>
+            <ul>
+                <li>PSO1: Apply mathematical foundations, algorithmic principles, and theoretical computer science in the modeling and design of computer-based systems...</li>
+                <li>PSO2: Demonstrate understanding of the principles and working of hardware and software aspects of computer systems.</li>
+                <li>PSO3: Use knowledge in various domains to identify research gaps and hence provide solutions to new ideas and innovations.</li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #dceeff;
+}
+
+header {
+    background-color: #770038;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav {
+    background-color: #b30086;
+    padding: 12px 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 40px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #ffd700;
+}
+
+main {
+    padding: 30px;
+    font-size: 18px;
+}
+
+h2 {
+    color: #660000;
+    margin-top: 30px;
+    font-size: 22px;
+}
+
+ul {
+    margin-left: 20px;
+    line-height: 1.6;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Online Examination Portal</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-box">
+        <h1>Choose Login Type</h1>
+        <div class="login-options">
+            <a href="admin-login.html">Admin Login</a>
+            <a href="student-login.html">Student Login</a>
+        </div>
+    </div>
+</body>
+</html>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background: linear-gradient(135deg, #dfe6e9, #a1c4fd);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.login-container {
+    background-color: #ffffff;
+    padding: 50px 70px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+
+.login-container h1 {
+    font-size: 28px;
+    color: #48620a;
+    margin-bottom: 40px;
+}
+
+
+.login-options a {
+    display: block;
+    font-size: 20px;
+    margin: 20px auto;
+    width: 220px;
+    background: linear-gradient(to right, #74d8ff, #4309e3);
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(9, 132, 227, 0.2);
+    transition: all 0.3s ease;
+}
+
+
+.login-options a:hover {
+    color: #f1f2f6;
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 8px 20px rgba(151, 227, 9, 0.4);
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    </head>
+<body>
+    <div class="container">
+        <h2>Registration</h2>
+        <form action="login.html" method="post">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="confirm">Confirm Password</label>
+                <input type="password" id="confirm" name="confirm" required>
+            </div>
+            
+            <button type="submit" class="btn">Register</button>
+            
+            <div class="login-link">
+                Already have an account? <a href="login.html">Login</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #6dd5fa, #2980b9);
+        }
+
+        .container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+            width: 350px;
+        }
+
+        .container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus {
+            border-color: #2980b9;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 10px;
+            background: #2980b9;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #1f6691;
+        }
+
+        .login-link {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .login-link a {
+            color: #2980b9;
+            text-decoration: none;
+        }
+
+        .login-link a:hover {
+            text-decoration: underline;
+        }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Result Page</title>
+  <link rel="stylesheet" href="result.css" />
+</head>
+<body>
+  <main class="result-container">
+    <h2>Examination Results</h2>
+    <div class="roll-form">
+  <label for="rollno">Roll Number:</label>
+  <input type="text" id="rollno" name="rollno" placeholder="Enter Roll Number" required>
+  <div class="button-group">
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </div>
+</div>
+    <table>
+      <thead>
+        <tr>
+          <th>S.No</th>
+          <th>Code</th>
+          <th>Subject</th>
+          <th>Ch1</th>
+          <th>Credits Exclude</th>
+          <th>Credits</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>23BHT212</td><td>Statistical Methods</td><td>A</td><td>0</td><td>3.00</td><td>P</td></tr>
+        <tr><td>2</td><td>23CAT203</td><td>Object Oriented Programming</td><td>B</td><td>0</td><td>3.00</td><td>P</td></tr>
+        <tr><td>3</td><td>23CDT201</td><td>Fundamentals of Data Science</td><td>B</td><td>0</td><td>3.00</td><td>P</td></tr>
+        <tr><td>4</td><td>23CAT205</td><td>Data Mining</td><td>C</td><td>0</td><td>3.00</td><td>P</td></tr>
+        <tr><td>5</td><td>23CST205</td><td>Operating Systems</td><td>B</td><td>0</td><td>2.00</td><td>P</td></tr>
+        <tr><td>6</td><td>23ESL209</td><td>Advanced Coding Lab - I</td><td>A</td><td>0</td><td>1.50</td><td>P</td></tr>
+        <tr><td>7</td><td>23CAL202</td><td>OOP through Java Lab</td><td>B</td><td>0</td><td>1.50</td><td>P</td></tr>
+        <tr><td>8</td><td>23CDL201</td><td>DataScience Lab</td><td>A</td><td>0</td><td>1.50</td><td>P</td></tr>
+        <tr><td>9</td><td>23CDS205</td><td>Skill Enhancement Course-II</td><td>A</td><td>0</td><td>1.50</td><td>P</td></tr>
+        <tr><td>10</td><td>23BHT208</td><td>Design Thinking</td><td>C</td><td>0</td><td>2.00</td><td>P</td></tr>
+      </tbody>
+    </table>
+    <div class="gpa-table">
+  <h3>Grade Summary</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>S.G.P.A</th>
+        <th>C.G.P.A</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>8.1</td>
+        <td>7.9</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+  </main>
+</body>
+</html>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #dceeff;
+}
+
+.result-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.result-container h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #003366;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+thead {
+  background-color: #f2a900;
+  color: white;
+}
+
+thead th {
+  padding: 12px 10px;
+  text-align: left;
+}
+
+tbody tr {
+  border-bottom: 1px solid #ccc;
+}
+
+tbody td {
+  padding: 10px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+.gpa-table {
+  margin-top: 40px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.gpa-table h3 {
+  text-align: center;
+  font-size: 24px;
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+.gpa-table table {
+  width: 50%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  font-size: 18px;
+}
+
+.gpa-table th,
+.gpa-table td {
+  padding: 12px 20px;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+
+.gpa-table thead {
+  background-color: #a6ff00;
+  color: white;
+}
+.roll-form {
+  background-color: #ffffff;
+  padding: 20px;
+  margin: 30px auto;
+  width: 50%;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.roll-form label {
+  font-size: 20px;
+  font-weight: bold;
+  color: #003366;
+}
+
+.roll-form input[type="text"] {
+  padding: 10px;
+  width: 70%;
+  margin: 10px 0;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.button-group {
+  margin-top: 10px;
+}
+
+.button-group button {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ff00aa;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button-group button:hover {
+  background-color: #4700cc;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    height: 100vh;
+    background-color: #e6f0fa; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.container {
+    background: #ffffff;
+    padding: 60px 80px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 500px;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+
+h1 {
+    font-size: 30px;
+    color: #0a3d62;
+    margin-bottom: 30px;
+    white-space: nowrap;
+    text-shadow: 1px 1px 2px rgba(10, 61, 98, 0.1);
+}
+
+
+.menu {
+    background-color: #e3f3fd;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+
+.menu a {
+    display: block;
+    font-size: 20px;
+    margin: 15px 0;
+    background: linear-gradient(to right, #74ffc5, #4a09e3);
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(9, 132, 227, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s, color 0.3s;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}
+
+
+.menu a:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 8px 20px rgba(180, 227, 9, 0.4);
+    color: #f1f2f6;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML & CSS Test</title>
+    <link rel="stylesheet" href="test.css">
+</head>
+<body>
+    <div class="test-container">
+        <h2>HTML & CSS Skill Test</h2>
+        <form>
+            <div class="question-card">
+                <p>1. What does HTML stand for?</p>
+                <label><input type="radio" name="q1"> Hyper Text Markup Language</label>
+                <label><input type="radio" name="q1"> Home Tool Markup Language</label>
+                <label><input type="radio" name="q1"> Hyperlinks and Text Mark Language</label>
+            </div>
+
+            <div class="question-card">
+                <p>2. Which HTML element is used for the largest heading?</p>
+                <label><input type="radio" name="q2"> &lt;heading&gt;</label>
+                <label><input type="radio" name="q2"> &lt;h6&gt;</label>
+                <label><input type="radio" name="q2"> &lt;h1&gt;</label>
+            </div>
+
+            <div class="question-card">
+                <p>3. Which property is used to change the background color in CSS?</p>
+                <label><input type="radio" name="q3"> bgcolor</label>
+                <label><input type="radio" name="q3"> background-color</label>
+                <label><input type="radio" name="q3"> color-background</label>
+            </div>
+
+            <div class="question-card">
+                <p>4. What is the correct HTML element for inserting a line break?</p>
+                <label><input type="radio" name="q4"> &lt;br&gt;</label>
+                <label><input type="radio" name="q4"> &lt;break&gt;</label>
+                <label><input type="radio" name="q4"> &lt;lb&gt;</label>
+            </div>
+
+            <div class="question-card">
+                <p>5. Which tag is used to create a hyperlink in HTML?</p>
+                <label><input type="radio" name="q5"> &lt;a&gt;</label>
+                <label><input type="radio" name="q5"> &lt;link&gt;</label>
+                <label><input type="radio" name="q5"> &lt;href&gt;</label>
+            </div>
+
+            <div class="question-card">
+                <p>6. Which CSS property controls the text size?</p>
+                <label><input type="radio" name="q6"> text-size</label>
+                <label><input type="radio" name="q6"> font-style</label>
+                <label><input type="radio" name="q6"> font-size</label>
+            </div>
+
+            <div class="question-card">
+                <p>7. Which HTML tag is used to define an unordered list?</p>
+                <label><input type="radio" name="q7"> &lt;ol&gt;</label>
+                <label><input type="radio" name="q7"> &lt;ul&gt;</label>
+                <label><input type="radio" name="q7"> &lt;li&gt;</label>
+            </div>
+
+            <div class="question-card">
+                <p>8. Which CSS property is used to align text to the center?</p>
+                <label><input type="radio" name="q8"> text-align</label>
+                <label><input type="radio" name="q8"> align</label>
+                <label><input type="radio" name="q8"> text-center</label>
+            </div>
+
+            <button type="submit">Submit Test</button>
+        </form>
+    </div>
+</body>
+</html>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #dceeff;
+    margin: 0;
+    padding: 0;
+}
+
+.test-container {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 35px;
+    font-size: 32px;
+}
+
+.question-card {
+    background-color: #f5fbff;
+    padding: 20px 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+}
+
+.question-card:hover {
+    transform: scale(1.01);
+}
+
+.question-card p {
+    font-weight: 600;
+    color: #34495e;
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+label {
+    display: block;
+    margin: 6px 0;
+    padding-left: 5px;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+}
+
+input[type="radio"] {
+    margin-right: 8px;
+    accent-color: #ff333d;
+    transform: scale(1.1);
+}
+
+button {
+    display: block;
+    width: 200px;
+    margin: 40px auto 0;
+    background: linear-gradient(to right, #33ff81, #b566ff);
+    color: white;
+    padding: 14px 0;
+    font-size: 17px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(to right, #007acc, #3399ff);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
